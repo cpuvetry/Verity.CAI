@@ -1,0 +1,9 @@
+{
+  "duplicate": 1,
+  "filtered": 73,
+  "dialogue": 181,
+  "train_paragraphs": 5309,
+  "val_paragraphs": 569,
+  "train_characters": 1833412,
+  "val_characters": 193756
+}
